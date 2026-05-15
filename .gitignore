@@ -1,0 +1,7 @@
+.gradio/
+mlruns/
+saved_models/
+experiment_logs/
+Documents/dataset/
+outputs/
+*.log
